@@ -1,6 +1,6 @@
 {
   "name": "python-standards",
-  "version": "0.1.0",
+  "version": "0004",
   "description": "Python standards on top of Trail of Bits' modern-python: uv workspaces, import-linter layers, Hypothesis, per-package versions and changelogs, versioned contracts.",
   "author": {
     "name": "j-baxter2"

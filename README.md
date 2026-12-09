@@ -81,9 +81,6 @@ What it ships:
   `/atk` summarises the log when you are back and asks the decisions that waited.
 - **`/wrapup`:** ends a session. It pushes what belongs on GitHub and removes the worktrees and
   helper branches GitHub already holds. It never deletes work that exists only locally.
-- **`using-other-agents`:** how to work with an agent that can reach what Claude can't
-  (Microsoft 365 Copilot, Databricks Genie): Claude writes the prompt with an output rule, you
-  run it and bring the answer back.
 - **The no-merge guard:** a hook that blocks merges, and pushes to main or master, while you
   are away.
 
@@ -196,6 +193,9 @@ Show me the plan before you write files, and keep secrets and private names out 
 ```
 
 ## Changing this repo
+
+The plugins here are exported from the maintainer's own repo, so an accepted change is made
+there and arrives in the next export, which is opened as a PR here.
 
 1. Change the plugin on a branch and bump its `version` in `.claude-plugin/plugin.json`. The
    version pins installs, so without a bump nobody gets the change.

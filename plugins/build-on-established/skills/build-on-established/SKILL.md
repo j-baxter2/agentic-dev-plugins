@@ -9,7 +9,7 @@ Use what many people already maintain before writing our own. A maintained libra
 design system, standard or template brings tested behaviour, conventions and docs for
 free; a hand-rolled one is ours to test and fix for ever.
 
-Examples of the kind of thing to reach for: a design system such as `govuk-frontend` or
+Examples of the kind of thing to reach for: a design system such as `nhsuk-frontend` or
 `meta/astryx` instead of bespoke CSS; iCalendar repeat rules (RFC 5545, e.g. via
 `python-dateutil`) instead of our own date arithmetic; an established file format or tool
 (ChordPro, CSV, JSON Schema) instead of an invented one.

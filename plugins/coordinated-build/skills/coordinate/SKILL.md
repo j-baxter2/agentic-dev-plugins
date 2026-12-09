@@ -13,7 +13,8 @@ report on that first, and on the rest in one line each.
 ## 1. Take the coordinator role
 
 Follow the `coordinated-build` skill, and read its settings (the `## Coordinated build` section
-of the project's CLAUDE.md, then the user's own; defaults where nothing is written). In short:
+of the project's CLAUDE.md, then one given in session context, then the user's own CLAUDE.md;
+defaults where nothing is written). In short:
 
 - Hand packages to helpers with the Agent tool, using this plugin's helper types, which set the
   model and effort per role:
@@ -50,6 +51,9 @@ files into the conversation.
 - **No-merge guard:** if `~/.claude/overnight-run.active` exists, the guard from an earlier
   `/afk` is still on. Say so in the report with the command that turns it off
   (`rm ~/.claude/overnight-run.active`). Don't remove it yourself.
+- **Setup check:** if a setup-check script is installed (for example by a private plugin, such
+  as a `doctor.sh` the session context names), run it in full mode; it only reads. Report its
+  result in one line: "setup ok", or its problems with their fix commands.
 - **Each project repo** (the same set as the pull step):
   - `docs/status.md`, and `docs/handover.md` or the newest handover;
   - its CLAUDE.md: what "done" means, who may merge what, and any `## Coordinated build`
