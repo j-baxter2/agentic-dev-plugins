@@ -1,0 +1,8 @@
+{
+  "name": "coordinated-build",
+  "version": "0.1.0",
+  "description": "Run large multi-part work (many packages, days of effort) as a coordinator handing packages to helper agents, with repo records, review points and handovers.",
+  "author": {
+    "name": "j-baxter2"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "agentic-dev-plugins",
+  "description": "Working-method skills and a coordinator with helper agent types, for Claude Code.",
+  "owner": {
+    "name": "j-baxter2"
+  },
+  "metadata": {
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "arrangement-first",
+      "source": "./plugins/arrangement-first",
+      "description": "Plan cheaply in 2D first (maps, charts, timetables, zone plans, seeded distributions) and get them approved before modelling, coding, rendering or recording."
+    },
+    {
+      "name": "build-on-established",
+      "source": "./plugins/build-on-established",
+      "description": "Before building a component, tool, script, page, format or process, look for an established, maintained option (library, design system, standard, template) and use it instead of hand-rolling."
+    },
+    {
+      "name": "coordinated-build",
+      "source": "./plugins/coordinated-build",
+      "description": "Run large multi-part work (many packages, days of effort) as a coordinator handing packages to helper agents, with repo records, review points and handovers."
+    },
+    {
+      "name": "evidence-led-design",
+      "source": "./plugins/evidence-led-design",
+      "description": "Before a big creative or design decision, measure successful reference works (a teardown) and decide from the ranges found, not from invention."
+    },
+    {
+      "name": "python-standards",
+      "source": "./plugins/python-standards",
+      "description": "Python standards on top of Trail of Bits' modern-python: uv workspaces, import-linter layers, Hypothesis, per-package versions and changelogs, versioned contracts."
+    }
+  ]
+}

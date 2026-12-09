@@ -1,0 +1,3 @@
+dist/
+# Private terms for scripts/check-no-private.sh: never commit this file.
+.private-terms.txt

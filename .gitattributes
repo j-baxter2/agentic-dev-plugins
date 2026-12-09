@@ -1,0 +1,4 @@
+# Shell scripts keep LF line endings on every machine: a hook script checked out with CRLF on
+# Windows doesn't run in Git Bash.
+* text=auto
+*.sh text eol=lf
