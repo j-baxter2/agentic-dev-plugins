@@ -10,7 +10,8 @@ safe to come back to.
 
 The settings named here in quotes ("Merging", "While away", "Board" and the rest) are in the
 `coordinated-build` skill, with their defaults. Read the `## Coordinated build` section of the
-project's CLAUDE.md, then the user's own, before you start.
+project's CLAUDE.md, then one given in session context, then the user's own CLAUDE.md, before
+you start.
 
 ## Start
 

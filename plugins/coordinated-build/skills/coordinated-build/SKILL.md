@@ -14,7 +14,7 @@ Use this for big pieces of work that split into packages and would overflow one 
 - **Confirm the tools first.** At the start, have one helper report which tools it actually has (device shell, browser, web search, project tools). Do any step helpers can't do yourself, kept short.
 
 ## Settings
-The parts of this workflow that differ between people and projects are settings. Read them from a `## Coordinated build` section in the project's CLAUDE.md, then in the user's own (`~/.claude/CLAUDE.md`). A setting that isn't written down has the default below. The project's rules always win where they are stricter.
+The parts of this workflow that differ between people and projects are settings. Read them from a `## Coordinated build` section, in this order: the project's CLAUDE.md, then one given in session context (for example by a plugin's session-start hook), then the user's own CLAUDE.md (`~/.claude/CLAUDE.md`). The first place that writes a setting wins; a setting that isn't written anywhere has the default below. The project's rules always win where they are stricter.
 
 | Setting | Default | What it sets |
 |---|---|---|

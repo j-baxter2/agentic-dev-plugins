@@ -1,6 +1,6 @@
 {
   "name": "build-on-established",
-  "version": "0.1.0",
+  "version": "0002",
   "description": "Before building a component, tool, script, page, format or process, look for an established, maintained option (library, design system, standard, template) and use it instead of hand-rolling.",
   "author": {
     "name": "j-baxter2"

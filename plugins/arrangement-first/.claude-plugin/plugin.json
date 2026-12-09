@@ -1,6 +1,6 @@
 {
   "name": "arrangement-first",
-  "version": "0.1.0",
+  "version": "0002",
   "description": "Plan cheaply in 2D first (maps, charts, timetables, zone plans, seeded distributions) and get them approved before modelling, coding, rendering or recording.",
   "author": {
     "name": "j-baxter2"
